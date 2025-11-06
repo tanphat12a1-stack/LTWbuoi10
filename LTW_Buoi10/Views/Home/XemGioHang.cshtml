@@ -1,0 +1,69 @@
+﻿@{
+    ViewBag.Title = "XemGioHang";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var tb = ViewBag.Success as string;
+}
+
+@using LTW_Buoi10.Models;
+@model GioHang
+
+<h2>Thông tin giỏ hàng đã chọn</h2><br />
+@if (Model == null)
+{
+    <h2>Giỏ hàng trống!!!</h2>    
+}
+else
+{
+<form action="/Home/LuuDonHang" method="post">
+    @{ 
+        tbl_KhachHang khach = Session["kh"] as tbl_KhachHang;
+        if(khach != null)
+        {
+        <div>
+            <table>
+                <tr>
+                    <td>Họ tên: @khach.TenKH</td>
+                    <td>Số điện thoại: @khach.SoDienThoai</td>
+                </tr>
+                <tr>
+                    <td>Ngày đặt hàng: @DateTime.Now.ToShortDateString()</td>
+                    <td>
+                        Ngày hẹn giao:
+                        <input type="date" name="txtNgayHenGiao" />
+                    </td>
+                </tr>
+            </table>
+        </div>
+        }
+        <table class="table">
+            <tr>
+                <td>Mã sách</td>
+                <td>Tên sách</td>
+                <td>Ảnh</td>
+                <td>Số lượng</td>
+                <td>Đơn giá</td>
+                <td>Thành tiền</td>
+            </tr>
+            @foreach (var item in Model.lst)
+            {
+            <tr>
+                <td>@item.iMaSach</td>
+                <td>@item.iTenSach</td>
+                <td>
+                    <img src="~/Content/Images/@item.iAnhBia" />
+                </td>
+                <td>@item.iSoLuong</td>
+                <td>@item.iDonGia</td>
+                <td>@item.ThanhTien</td>
+            </tr>
+            }
+            <tr>
+                <td colspan="3">Tổng tiền</td>\
+                <td>@Model.TongThanhTien()</td>
+            </tr>
+        </table>
+        <input type="submit"  value="Đồng ý đặt hàng" />
+
+    }
+</form>
+}

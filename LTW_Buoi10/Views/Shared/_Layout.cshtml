@@ -1,0 +1,74 @@
+﻿@using LTW_Buoi10.Models;
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link href="~/Content/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row mt-2 bg-secondary p-2">
+            <div class="col-6"><input type="text" name="timkiem"  placeholder="Nhập thứ bạn cần tìm" class="form-control"/></div>
+            <div class="col-6 d-flex">
+                @{
+                    tbl_KhachHang khach = Session["kh"] as tbl_KhachHang;
+                    if (khach == null)
+                    {
+                        <a href="/Home/DangNhap">Đăng nhập | </a>
+                        <a href="#">Đăng ký | </a>        
+                    }
+                    else
+                    {
+                        <a href="/Home/DangXuat">Đăng xuất | </a>
+                    }
+                }
+           
+                <a href="/Home/XemGioHang">
+                    Giỏ hàng<img src="~/Content/Images/cart.png" width="25" />
+                    @{
+                        GioHang gio = Session["gh"] as GioHang;
+                        if (gio == null || gio.TongSLHang() == 0)
+                        {
+                            <span>(0)</span>
+                        }
+                        else
+                        {
+                            <span>(@gio.TongSLHang())</span>
+                        }
+                    }
+                </a>
+            </div>
+        </div>
+        <div class="row bg-dark">
+            <div class="col-6"></div>
+            <div class="col-6">
+                <ul class="nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Home/Index">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Giới thiệu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hướng dẫn sử dụng</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Liên hệ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="row container m-auto">
+            @RenderBody()
+        </div>
+    </div>
+    
+
+    @Scripts.Render("~/bundles/jquery")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

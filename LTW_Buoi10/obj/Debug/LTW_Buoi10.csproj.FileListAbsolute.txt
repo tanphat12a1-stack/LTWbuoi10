@@ -1,0 +1,60 @@
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\LTW_Buoi10.dll.config
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\LTW_Buoi10.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\LTW_Buoi10.pdb
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\Antlr3.Runtime.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\EntityFramework.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\Microsoft.Web.Infrastructure.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\Microsoft.Web.Mvc.FixedDisplayModes.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\Newtonsoft.Json.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Mvc.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Optimization.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Providers.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Razor.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.Deployment.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.Razor.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\WebGrease.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\EntityFramework.xml
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\Newtonsoft.Json.xml
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Mvc.xml
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Razor.xml
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.xml
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.Deployment.xml
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.Razor.xml
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\obj\Debug\LTW_Buoi10.csprojResolveAssemblyReference.cache
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\obj\Debug\LTW_Buoi10.dll
+E:\LuuDuLieuSinhVien\@MaiNhatHuy\LTW_Buoi10\LTW_Buoi10\obj\Debug\LTW_Buoi10.pdb
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\LTW_Buoi10.dll.config
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\LTW_Buoi10.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\LTW_Buoi10.pdb
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\Antlr3.Runtime.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\EntityFramework.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\Microsoft.Web.Infrastructure.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\Microsoft.Web.Mvc.FixedDisplayModes.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\Newtonsoft.Json.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Net.Http.Formatting.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Http.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Http.WebHost.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Mvc.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Optimization.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Providers.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Razor.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.Deployment.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.Razor.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\WebGrease.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\EntityFramework.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\Newtonsoft.Json.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Net.Http.Formatting.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Http.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Http.WebHost.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Mvc.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.Razor.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.Deployment.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\bin\System.Web.WebPages.Razor.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\obj\Debug\LTW_Buoi10.csproj.AssemblyReference.cache
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\obj\Debug\LTW_Buoi10.csproj.CoreCompileInputs.cache
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\obj\Debug\LTW_Buoi10.csproj.Up2Date
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\obj\Debug\LTW_Buoi10.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\LTWeb\LTW_Buoi10\LTW_Buoi10\obj\Debug\LTW_Buoi10.pdb

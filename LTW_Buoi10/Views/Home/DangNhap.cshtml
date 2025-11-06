@@ -1,0 +1,13 @@
+﻿@{
+    ViewBag.Title = "DangNhap";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="m-auto">
+    <form action="/Home/DangNhap" method="post" class="d-flex flex-column align-items-center">
+        <b>Đăng nhập</b><br />
+        <input type="text" name="txtName" placeholder="Tên khách hàng" /><br />
+        <input type="text" name="txtPass" placeholder="Mật khẩu" /><br />
+        <button type="submit">Đăng nhập</button>
+    </form>
+</div>

@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 9" name="QLDHS">
+  <DataContextMoniker Name="/QLDHSDataContext" />
+  <nestedChildShapes>
+    <classShape Id="79736cd7-b215-4db4-87ba-47d9d52166f1" absoluteBounds="3.5, 1.25, 2, 1.3862939453125">
+      <DataClassMoniker Name="/QLDHSDataContext/tbl_ChiTiet" />
+      <nestedChildShapes>
+        <elementListCompartment Id="aa68d7fa-48c2-4919-a1d8-e64c80825672" absoluteBounds="3.515, 1.71, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="96a6940f-c5d2-4718-ab61-2324f13f49bf" absoluteBounds="0.75, 0.875, 2, 1.9631982421875">
+      <DataClassMoniker Name="/QLDHSDataContext/tbl_SanPham" />
+      <nestedChildShapes>
+        <elementListCompartment Id="284dc9da-7869-45d9-bad0-c546818cd93b" absoluteBounds="0.765, 1.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="aa1b695b-9587-4696-9e05-ff197553f7ff" absoluteBounds="0.75, 4, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/QLDHSDataContext/tbl_HoaDon" />
+      <nestedChildShapes>
+        <elementListCompartment Id="29c59d1e-38bb-402a-ae90-96434c570e18" absoluteBounds="0.765, 4.46, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1bc37cc7-4961-4143-8e85-3d9e30a8cbd0" absoluteBounds="1.5, 7, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/QLDHSDataContext/tbl_KhachHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d0d7e7ca-949e-4b51-bc4d-052cd9e5abbf" absoluteBounds="1.5150000000000001, 7.46, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 1.94314697265625); (3.5 : 1.94314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QLDHSDataContext/tbl_SanPham/tbl_SanPham_tbl_ChiTiet" />
+      <nodes>
+        <classShapeMoniker Id="96a6940f-c5d2-4718-ab61-2324f13f49bf" />
+        <classShapeMoniker Id="79736cd7-b215-4db4-87ba-47d9d52166f1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 1.53407348632813); (3.5 : 1.53407348632813)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QLDHSDataContext/tbl_SanPham/tbl_SanPham_tbl_ChiTiet1" />
+      <nodes>
+        <classShapeMoniker Id="96a6940f-c5d2-4718-ab61-2324f13f49bf" />
+        <classShapeMoniker Id="79736cd7-b215-4db4-87ba-47d9d52166f1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 4.88544840494792); (4.5 : 4.88544840494792); (4.5 : 2.6362939453125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QLDHSDataContext/tbl_HoaDon/tbl_HoaDon_tbl_ChiTiet" />
+      <nodes>
+        <classShapeMoniker Id="aa1b695b-9587-4696-9e05-ff197553f7ff" />
+        <classShapeMoniker Id="79736cd7-b215-4db4-87ba-47d9d52166f1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.125 : 7); (2.125 : 5.77089680989583)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QLDHSDataContext/tbl_KhachHang/tbl_KhachHang_tbl_HoaDon" />
+      <nodes>
+        <classShapeMoniker Id="1bc37cc7-4961-4143-8e85-3d9e30a8cbd0" />
+        <classShapeMoniker Id="aa1b695b-9587-4696-9e05-ff197553f7ff" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
